@@ -1,0 +1,10 @@
+# working files, not part of the published archive
+batches/
+shots/
+
+# intermediate slices (regenerate from raw/ with tools/slice.ps1)
+slices/
+
+# caches
+__pycache__/
+*.pyc

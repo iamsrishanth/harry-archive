@@ -1,0 +1,1521 @@
+workflow "harry-chat-transcribe-w1" completed (6 agents).
+Return value:
+[
+  {
+    "id": "b01",
+    "ok": true,
+    "data": {
+      "slices": [
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-233535_s01.png",
+          "messages": [
+            {
+              "speaker": "time",
+              "kind": "time",
+              "text": "10:33 PM",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Oyee tanvii",
+              "timeLabel": "10:33 PM"
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Heyyy",
+              "timeLabel": "10:33 PM"
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Heyyy 😁 just hey na... inka konchem interesting ga welcome cheppochu kada! 😉",
+              "timeLabel": "10:33 PM"
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Do i know you?",
+              "timeLabel": "10:33 PM"
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "No 😊 but Nenu antha easy ga strangers ki text cheyyanu but nee tho matladali anipinchindhi. Andhuke hi cheppa. Manchi friendship ki oka small conversation chaalu kada 😉",
+              "timeLabel": "10:33 PM"
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Umm but do you even know me",
+              "timeLabel": "10:33 PM"
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-233535_s02.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Yes not personally cafe lo chusa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Oh mari endarino chusi untar kada nake enduk text cheyalanipichindhi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Andharini chudatam veru, konthamandhi matram manaki teliyakundane special ga anipistharu kada... nuvvu ala anipinchav. Andhuke text chesa. Inthaki friendship ki chance isthava madam? 😉❤️",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Na account ela dorikindi asalu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Haha 😄 nee account dorakadam kanna dhorikaka text cheyyalanipinchadam interesting kada! Ala suggestions lo chusa,so thought of saying hi. 😊",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ahaaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Hi then",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Hi hi hi hi hiiiiiiiiiiioo",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Haha, Instagram lo chala accounts kanipisthayi kada... kaani anni accounts ki text cheyyalanipinchadhu. Nee profile chusaka edo manchi vibe anipinchindhi. Andhuke konchem dhairyam chesi hi cheppa. Baaga parichayam ayyaka naa decision correct ani neeke anipisthundhi emo",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-233535_s03.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "sticker",
+              "text": "😨",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Hi 😊 Ela unnaru? Finally hi ki reply vachindhi... ippudu conversation interesting ga start cheddhama? 😉",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Cheppandi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Em ledhandi mee gurinchi konchem telusukundham ani... first impression aithe baagundhi migatha story conversation lo telusthundhi kada 😉",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "And me username chala nachindi naku oyee tanvii live lo pelluthunato",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Hehe",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-233535_s04.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ofcourse ofcourse",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-234435_s01.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Wat do u do ??",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Meeru text chesar kada tell me about yourself first",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Okay then let me introduce myself properly I'm Harry Recently completed my Master's in the UK 🇬🇧 and currently working with Waitrose there Vacation kosam India vachanu, so konchem chill avthunna. Work life nunchi small break anamata 😊 Mari mee gurinchi kuda konchem cheppandi mimmalni kuda telusukovali kada",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Daniki mundu when did you see me at the cafe?",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ala information easy ga ela",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-234435_s02.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Yes",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "•••",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-234956_s01.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Na gurinchi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "When?",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "See, God's plan evariki teliyadhu kada... evarini eppudu ekkada ela kalapalo aayanake telusu. Sometimes unexpected ga kalisina parichayale beautiful memories avuthayi. 😌❤️",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "I don't know anything about you",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Ni name tanvi ani just now I got to know",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Chala poetic ga matladtunnaru andaritho ilane matladtara",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Haha 😂 Andharitho ilane matladanu madam... konthamandhitho matladinappudu maatale automatic ga poetic aipothayi. Meeru aa category lo unnaremo! 😉",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-234956_s02.png",
+          "messages": []
+        }
+      ]
+    },
+    "raw": null
+  },
+  {
+    "id": "b02",
+    "ok": true,
+    "data": {
+      "slices": [
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-235136_s01.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "See, God's plan evariki teliyadhu kada... evarini eppudu ekkada ela kalapalo aayanake telusu. Sometimes unexpected ga kalisina parichayale beautiful memories avuthayi. 😊❤️",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Na gurinchi] I don't know anything about you",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Ni name tanvi ani just now I got to know",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Chala poetic ga matladtunnaru andaritho ilane matladtara",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Chala poetic ga matladtunnaru andaritho ilane matladtara] Haha 😂 Andharitho ilane matladanu madam... konthamandhitho matladinappudu maatale automatic ga poetic aipothayi. Meera aa category lo unnaremo! 😏",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "And honestly, you look so, so, so beautiful... World Beauty ani cheppina thakkuve emo 😍 But naa compliment just looks kosam matrame kaadhu, nee smile lo edo special charm undhi. ❤️",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-235136_s02.png",
+          "messages": []
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-235251_s01.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "When?",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "See, God's plan evariki teliyadhu kada... evarini eppudu ekkada ela kalapalo aayanake telusu. Sometimes unexpected ga kalisina parichayale beautiful memories avuthayi. 😊❤️",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Na gurinchi] I don't know anything about you",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Ni name tanvi ani just now I got to know",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Chala poetic ga matladtunnaru andaritho ilane matladtara",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Chala poetic ga matladtunnaru andaritho ilane matladtara] Haha 😂 Andharitho ilane matladanu madam... konthamandhitho matladinappudu maatale automatic ga poetic aipothayi. Meera aa category lo unnaremo! 😏",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "And honestly, you look so, so, so beautiful... World Beauty ani cheppina thakkuve emo 😍 But naa compliment just looks kosam matrame kaadhu, nee smile lo edo special charm undhi. ❤️",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-235251_s02.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "It's attracted me to text you 🥺",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-235644_s01.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "And me username chala nachindi naku oyee tanvii live lo pelluthunato",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: And me username chala nachindi naku oyee tanvii live lo pelluthunato] Hehe",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: Em ledhandi mee gurinchi konchem telusukundham ani... first impression aithe baagundhi migatha story convers...see more] Ofcourse ofcourse",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Wat do u do ??",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Meeru text chesar kada tell me about yourself first",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Okay then let me introduce myself properly I'm Harry Recently completed my Master's in the UK 🇬🇧 and currently working with Waitrose there Vacation kosam India vachanu, so konchem chill avthunna. Work life nunchi small break anamata 😄 Mari mee gurinchi kuda konchem cheppandi mimmalni kuda telusukovali kada",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-235644_s02.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Daniki mundu when did you see me at the cafe?",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ala information easy ga ela",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Daniki mundu when did you see me at the cafe?] Yes",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Ala information easy ga ela] Em information",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Na gurinchi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: Yes] When?",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "See, God's plan evariki teliyadhu kada... evarini eppudu ekkada ela kalapalo aayanake telusu. Sometimes unexpected ga kalisina parichayale beautiful memories avuthayi. 😊❤️",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-235644_s03.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Na gurinchi] I don't know anything about you",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Ni name tanvi ani just now I got to know",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Chala poetic ga matladtunnaru andaritho ilane matladtara",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Chala poetic ga matladtunnaru andaritho ilane matladtara] Haha 😂 Andharitho ilane matladanu madam... konthamandhitho matladinappudu maatale automatic ga poetic aipothayi. Meera aa category lo unnaremo! 😏",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "And honestly, you look so, so, so beautiful... World Beauty ani cheppina thakkuve emo 😍 But naa compliment just looks kosam matrame kaadhu, nee smile lo edo special charm undhi. ❤️",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "It's attracted me to text you 🥺",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-235644_s04.png",
+          "messages": []
+        }
+      ]
+    },
+    "raw": null
+  },
+  {
+    "id": "b03",
+    "ok": true,
+    "data": {
+      "slices": [
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002743_s01.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Haa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Idi recent vacation ah seems like you like to travel] Yes",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ekkadaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Place bagundi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Bail",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Oh that's cool",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "UK annaru masters annaru cute ga kuda unnaru so gf unde untadi kadaa ila vere ammaiki text cheyocha",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: UK annaru masters annaru cute ga kuda unnaru so gf unde untadi kadaa ila vere ammaiki text cheyocha] So tough question cute aa thank you gf untha ee time meku eduku text chasthutha emo further lo osthudhe emo waiting for her",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002743_s02.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Andaru Ela rejected chasthunaru gf undi ani but to be frank still leading single life",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002812_s01.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "just looks kosam matrame kaadhu, nee smile lo edo special charm undhi. ❤️",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "It's attracted me to text you 😍",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "I'll text in a bit",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Ok ok 👍",
+              "timeLabel": null
+            },
+            {
+              "speaker": "time",
+              "kind": "time",
+              "text": "12:11 AM",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: And honestly, you look so, so, so beautiful... World Beauty ani cheppina thakkuve emo 😍 But naa compliment just loo...] Aww thankyou",
+              "timeLabel": "12:11 AM"
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "U didn't say about u ??",
+              "timeLabel": "12:11 AM"
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Kani meeru ela kanipistaro theliyadu ka",
+              "timeLabel": "12:11 AM"
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: U didn't say about u ??] Ee year btech graduated preparing for further studies",
+              "timeLabel": "12:11 AM"
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002812_s02.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Ee year btech graduated preparing for further studies] Ohh that's nice",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Kani meeru ela kanipistaro theliyadu ka] I didn't get u",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "You know how I look you saw me live too but I don't know meeru ela untaro",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: You know how I look you saw me live too but I don't know meeru ela untaro] Adhe em undi let's meet then 😜",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "How about a selfie until then",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "See me girl selfie tesukunato ma boy selfie lo worst kadu worst'oo worst",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002906_s01.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "And honestly, you look so, so, so beautiful... World Beauty ani cheppina thakkuve emo 😍 But naa compliment just looks kosam matrame kaadhu, nee smile lo edo special charm undhi. ❤️",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "It's attracted me to text you 😍",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "I'll text in a bit",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Ok ok 👍",
+              "timeLabel": null
+            },
+            {
+              "speaker": "time",
+              "kind": "time",
+              "text": "12:11 AM",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: And honestly, you look so, so, so beautiful... World Beauty ani cheppina thakkuve emo 😍 But naa compliment just loo...] Aww thankyou",
+              "timeLabel": "12:11 AM"
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "U didn't say about u ??",
+              "timeLabel": "12:11 AM"
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Kani meeru ela kanipistaro theliyadu ka",
+              "timeLabel": "12:11 AM"
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: U didn't say about u ??] Ee year btech graduated preparing for further studies",
+              "timeLabel": "12:11 AM"
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002906_s02.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Ee year btech graduated preparing for further studies] Ohh that's nice",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Kani meeru ela kanipistaro theliyadu ka] I didn't get u",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "You know how I look you saw me live too but I don't know meeru ela untaro",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: You know how I look you saw me live too but I don't know meeru ela untaro] Adhe em undi let's meet then 😜",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "How about a selfie until then",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "See me girl selfie tesukunato ma boy selfie lo worst kadu worst'oo worst",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Photos???",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Ok 👍",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002906_s03.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Yep waitingg",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "photo",
+              "text": "photo of a man in an adidas t-shirt and jeans standing in front of an elephant",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ooo you got a cool tattoo",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Neku Istem ma tattoo",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Yep",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Ooo you got a cool tattoo] Thank you 🙏",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Do you have any tattoo",
+              "timeLabel": null
+            }
+          ]
+        }
+      ]
+    },
+    "raw": null
+  },
+  {
+    "id": "b04",
+    "ok": true,
+    "data": {
+      "slices": [
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002906_s04.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ooo you got a cool tattoo",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Thank you 🙏",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Do you have any tattoo",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Nope",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Istame kani veyinchalante bhayam",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Hahaha",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "U know that's tattoo took 4 hr",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Omg",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Eppud eyinchukunnarh",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "How recent",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Oka mini hell chusa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "2 yr back",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Oh",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Hmm",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "photo",
+              "text": "photo of a man standing outside a temple with an elephant",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Idi recent vacation ah seems like you like to travel",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002906_s05.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Haa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Idi recent vacation ah seems like you like to travel] Yes",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ekkadaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Place bagundi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Bail",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Oh that's cool",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "UK annaru masters annaru cute ga kuda unnaru so gf unde untadi kadaa ila vere ammaiki text cheyocha",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: UK annaru masters annaru cute ga kuda unnaru so gf unde untadi kadaa ila vere ammaiki text cheyocha] So tough question cute aa thank you gf untha ee time meku eduku text chasthutha emo further lo osthudhe emo waiting for her",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Andaru Ela rejected chasthunaru gf",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-003131_s01.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: UK annaru masters annaru cute ga kuda unnaru so gf unde untadi kadaa ila vere ammaiki text cheyocha] So tough question cute aa thank you gf untha ee time meku eduku text chasthutha emo further lo osthudhe emo waiting for her",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Andaru Ela rejected chasthunaru gf undi ani but to be frank still leading single life",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ee skills tho we patiki unde undali gf",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Ee skills tho we patiki unde undali gf] Ya undale but na faith undale dagara na undi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Epudo oka girl nachindi approach iya but still she didn't accept my friend request Chudo Ela untodhe na faith",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ippudu okay but everyone has a past right",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Ippudu okay but everyone has a past right] Ya past undi Epudo oka good vibe undi I don't wanna take that topic malle mood spoil ipodhe when time comes definitely I will tell about my past",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-003131_s02.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Suree i understandd",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-003513_s01.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Ippudu okay but everyone has a past right] Ya past undi Epudo oka good vibe undi I don't wanna take that topic malle mood spoil ipodhe when time comes definitely I will tell about my past",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Suree i understandd",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Thank you so much for understanding",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Always",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Epudo oka girl nachindi approach iya but still she didn't accept my friend request Chudo Ela untodhe na faith] I didn't answer for this",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ardam kalee",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Epudo oka ammayi nachindhi ani approach ayya... friend request kuda pampincha, kaani inka accept cheyyaledhu. Chuddham mari, naa fate ela undo",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Eppudu eh ammayi",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-003513_s02.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Devudaa",
+              "timeLabel": null
+            }
+          ]
+        }
+      ]
+    },
+    "raw": null
+  },
+  {
+    "id": "b05",
+    "ok": true,
+    "data": {
+      "slices": [
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-003718_s01.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "I didn’t answer for this",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ardam kalee",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Epudo oka ammayi nachindhi ani approach ayya... friend request kuda pampincha, kaani inka accept cheyyaledhu. Chuddam mari, naa fate ela undo",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Eppudu eh ammayi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Devudaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Em ayindii",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Neku acting lo chala scope undi ani na feel",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Me proper Ekada",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Nak ardam katle eppudo ani annaru ela ardam avali",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: Me proper Ekada] Nizamabad",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Meedi?",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-003718_s02.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Warangal",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-004014_s01.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "I didn’t answer for this",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ardam kalee",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Epudo oka ammayi nachindhi ani approach ayya... friend request kuda pampincha, kaani inka accept cheyyaledhu. Chuddam mari, naa fate ela undo",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Eppudu eh ammayi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Devudaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Em ayindii",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Neku acting lo chala scope undi ani na feel",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Me proper Ekada",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Nak ardam katle eppudo ani annaru ela ardam avali",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: Me proper Ekada] Nizamabad",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Meedi?",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-004014_s02.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Warangal",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Present hyd lo nizamabad",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-005144_s01.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Neku acting lo chala scope undi ani na feel",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Me proper Ekada",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Nak ardam katle eppudo ani annaru ela ardam avali",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: Me proper Ekada] Nizamabad",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Meedi?",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Warangal",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Present hyd lo nizamabad",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: Warangal] Oh",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: Present hyd lo nizamabad] Hyderabad eh",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Hyd Ekada",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-005144_s02.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Rajendranagar",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Hyd lo na unda",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ha",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Ato side",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Meeru?",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Warangal lo una",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Meru oka function undi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ohh",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Miru single okay mari nak bf unnadu ani theluskovalani leda",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Miru single okay mari nak bf unnadu ani theluskovalani leda] No I won’t ask",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Enduku",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Una ee Kocham happiness ni kuda eduku miss chusukovadam ani",
+              "timeLabel": null
+            }
+          ]
+        }
+      ]
+    },
+    "raw": null
+  },
+  {
+    "id": "b06",
+    "ok": true,
+    "data": {
+      "slices": [
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-005144_s03.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Enduku",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Una ee Kocham happiness ni kuda eduku miss chusukovadam ani",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "What if undi untee",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Meku black magic chase na vipu tipukutha",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Hahahaha",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ahaaaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Intha beautiful girl evaru miss chasukutaru chepu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Koncham ekkuva pogidestunnaru",
+              "timeLabel": null
+            },
+            {
+              "
+… [truncated: 11242 more characters]

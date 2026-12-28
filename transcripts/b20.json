@@ -1,0 +1,61 @@
+{
+  "id": "b20",
+  "slices": [
+    {
+      "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190114_s06.png",
+      "messages": [
+        {"speaker": "left", "kind": "reel", "text": "reel: Pellam Pichodu", "timeLabel": null},
+        {"speaker": "right", "kind": "text", "text": "[replying to: Pellam Pichodu reel] Bane dreams", "timeLabel": null},
+        {"speaker": "left", "kind": "text", "text": "Undale kada", "timeLabel": null},
+        {"speaker": "right", "kind": "text", "text": "Undali undali", "timeLabel": null},
+        {"speaker": "left", "kind": "text", "text": "Do u have siblings", "timeLabel": null},
+        {"speaker": "right", "kind": "text", "text": "No", "timeLabel": null},
+        {"speaker": "right", "kind": "text", "text": "Only child", "timeLabel": null},
+        {"speaker": "left", "kind": "text", "text": "Nice", "timeLabel": null}
+      ]
+    },
+    {
+      "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190114_s07.png",
+      "messages": [
+        {"speaker": "right", "kind": "text", "text": "You?", "timeLabel": null},
+        {"speaker": "left", "kind": "text", "text": "2 elder brothers", "timeLabel": null},
+        {"speaker": "right", "kind": "text", "text": "Oh", "timeLabel": null},
+        {"speaker": "left", "kind": "reel", "text": "reel: @thefirstshow.tfi", "timeLabel": null},
+        {"speaker": "left", "kind": "reel", "text": "reel: @_dhyan_2305_", "timeLabel": null}
+      ]
+    },
+    {
+      "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190114_s08.png",
+      "messages": [
+        {"speaker": "left", "kind": "reel", "text": "reel: @podikaram1", "timeLabel": null},
+        {"speaker": "left", "kind": "reel", "text": "reel: @vyshnavi_on_b...", "timeLabel": null}
+      ]
+    },
+    {
+      "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190114_s09.png",
+      "messages": [
+        {"speaker": "right", "kind": "text", "text": "Ee movie kuda chudaled nen", "timeLabel": null},
+        {"speaker": "left", "kind": "text", "text": "Same reel lo clip chuda", "timeLabel": null},
+        {"speaker": "left", "kind": "text", "text": "Chusa", "timeLabel": null},
+        {"speaker": "right", "kind": "text", "text": "Oh", "timeLabel": null},
+        {"speaker": "left", "kind": "reel", "text": "reel: @dhanushzz_05", "timeLabel": null}
+      ]
+    },
+    {
+      "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190114_s10.png",
+      "messages": [
+        {"speaker": "left", "kind": "reel", "text": "reel: @indianmetag...", "timeLabel": null},
+        {"speaker": "left", "kind": "reel", "text": "reel: @hhaariniiii", "timeLabel": null}
+      ]
+    },
+    {
+      "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190114_s11.png",
+      "messages": [
+        {"speaker": "left", "kind": "reel", "text": "reel: @shashi_official1", "timeLabel": null},
+        {"speaker": "right", "kind": "reel", "text": "reel: @tejasriii.14", "timeLabel": null},
+        {"speaker": "left", "kind": "text", "text": "Oyee", "timeLabel": null},
+        {"speaker": "right", "kind": "text", "text": "Ha?", "timeLabel": null}
+      ]
+    }
+  ]
+}

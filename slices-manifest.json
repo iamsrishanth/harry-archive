@@ -1,0 +1,987 @@
+﻿[
+    {
+        "id":  "b01",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-233535_s01.png",
+                           "source":  "20261225-233535",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-233535_s02.png",
+                           "source":  "20261225-233535",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-233535_s03.png",
+                           "source":  "20261225-233535",
+                           "index":  3
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-233535_s04.png",
+                           "source":  "20261225-233535",
+                           "index":  4
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-234435_s01.png",
+                           "source":  "20261225-234435",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-234435_s02.png",
+                           "source":  "20261225-234435",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-234956_s01.png",
+                           "source":  "20261225-234956",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-234956_s02.png",
+                           "source":  "20261225-234956",
+                           "index":  2
+                       }
+                   ]
+    },
+    {
+        "id":  "b02",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-235136_s01.png",
+                           "source":  "20261225-235136",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-235136_s02.png",
+                           "source":  "20261225-235136",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-235251_s01.png",
+                           "source":  "20261225-235251",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-235251_s02.png",
+                           "source":  "20261225-235251",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-235644_s01.png",
+                           "source":  "20261225-235644",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-235644_s02.png",
+                           "source":  "20261225-235644",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-235644_s03.png",
+                           "source":  "20261225-235644",
+                           "index":  3
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261225-235644_s04.png",
+                           "source":  "20261225-235644",
+                           "index":  4
+                       }
+                   ]
+    },
+    {
+        "id":  "b03",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002743_s01.png",
+                           "source":  "20261226-002743",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002743_s02.png",
+                           "source":  "20261226-002743",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002812_s01.png",
+                           "source":  "20261226-002812",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002812_s02.png",
+                           "source":  "20261226-002812",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002906_s01.png",
+                           "source":  "20261226-002906",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002906_s02.png",
+                           "source":  "20261226-002906",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002906_s03.png",
+                           "source":  "20261226-002906",
+                           "index":  3
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002906_s04.png",
+                           "source":  "20261226-002906",
+                           "index":  4
+                       }
+                   ]
+    },
+    {
+        "id":  "b04",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002906_s05.png",
+                           "source":  "20261226-002906",
+                           "index":  5
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-002906_s06.png",
+                           "source":  "20261226-002906",
+                           "index":  6
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-003131_s01.png",
+                           "source":  "20261226-003131",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-003131_s02.png",
+                           "source":  "20261226-003131",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-003513_s01.png",
+                           "source":  "20261226-003513",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-003513_s02.png",
+                           "source":  "20261226-003513",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-003718_s01.png",
+                           "source":  "20261226-003718",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-003718_s02.png",
+                           "source":  "20261226-003718",
+                           "index":  2
+                       }
+                   ]
+    },
+    {
+        "id":  "b05",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-004014_s01.png",
+                           "source":  "20261226-004014",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-004014_s02.png",
+                           "source":  "20261226-004014",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-005144_s01.png",
+                           "source":  "20261226-005144",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-005144_s02.png",
+                           "source":  "20261226-005144",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-005144_s03.png",
+                           "source":  "20261226-005144",
+                           "index":  3
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-010248_s01.png",
+                           "source":  "20261226-010248",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-010248_s02.png",
+                           "source":  "20261226-010248",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-010248_s03.png",
+                           "source":  "20261226-010248",
+                           "index":  3
+                       }
+                   ]
+    },
+    {
+        "id":  "b06",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-010248_s04.png",
+                           "source":  "20261226-010248",
+                           "index":  4
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-010248_s05.png",
+                           "source":  "20261226-010248",
+                           "index":  5
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-010248_s06.png",
+                           "source":  "20261226-010248",
+                           "index":  6
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-010248_s07.png",
+                           "source":  "20261226-010248",
+                           "index":  7
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-012251_s01.png",
+                           "source":  "20261226-012251",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-012251_s02.png",
+                           "source":  "20261226-012251",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-012251_s03.png",
+                           "source":  "20261226-012251",
+                           "index":  3
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-012251_s04.png",
+                           "source":  "20261226-012251",
+                           "index":  4
+                       }
+                   ]
+    },
+    {
+        "id":  "b07",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-012251_s05.png",
+                           "source":  "20261226-012251",
+                           "index":  5
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-012748_s01.png",
+                           "source":  "20261226-012748",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-012748_s02.png",
+                           "source":  "20261226-012748",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-012748_s03.png",
+                           "source":  "20261226-012748",
+                           "index":  3
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-013228_s01.png",
+                           "source":  "20261226-013228",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-013228_s02.png",
+                           "source":  "20261226-013228",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-013228_s03.png",
+                           "source":  "20261226-013228",
+                           "index":  3
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-013616_s01.png",
+                           "source":  "20261226-013616",
+                           "index":  1
+                       }
+                   ]
+    },
+    {
+        "id":  "b08",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-013616_s02.png",
+                           "source":  "20261226-013616",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-013714_s01.png",
+                           "source":  "20261226-013714",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-013714_s02.png",
+                           "source":  "20261226-013714",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-014202_s01.png",
+                           "source":  "20261226-014202",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-014202_s02.png",
+                           "source":  "20261226-014202",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-014202_s03.png",
+                           "source":  "20261226-014202",
+                           "index":  3
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-014246_s01.png",
+                           "source":  "20261226-014246",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-014246_s02.png",
+                           "source":  "20261226-014246",
+                           "index":  2
+                       }
+                   ]
+    },
+    {
+        "id":  "b09",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-014338_s01.png",
+                           "source":  "20261226-014338",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-014338_s02.png",
+                           "source":  "20261226-014338",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-014513_s01.png",
+                           "source":  "20261226-014513",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-014513_s02.png",
+                           "source":  "20261226-014513",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-020956_s01.png",
+                           "source":  "20261226-020956",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-020956_s02.png",
+                           "source":  "20261226-020956",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-020956_s03.png",
+                           "source":  "20261226-020956",
+                           "index":  3
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-020956_s04.png",
+                           "source":  "20261226-020956",
+                           "index":  4
+                       }
+                   ]
+    },
+    {
+        "id":  "b10",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-020956_s05.png",
+                           "source":  "20261226-020956",
+                           "index":  5
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-022230_s01.png",
+                           "source":  "20261226-022230",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-022230_s02.png",
+                           "source":  "20261226-022230",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-022230_s03.png",
+                           "source":  "20261226-022230",
+                           "index":  3
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-022230_s04.png",
+                           "source":  "20261226-022230",
+                           "index":  4
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-022913_s01.png",
+                           "source":  "20261226-022913",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-022913_s02.png",
+                           "source":  "20261226-022913",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-022913_s03.png",
+                           "source":  "20261226-022913",
+                           "index":  3
+                       }
+                   ]
+    },
+    {
+        "id":  "b11",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-022913_s04.png",
+                           "source":  "20261226-022913",
+                           "index":  4
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-024121_s01.png",
+                           "source":  "20261226-024121",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-024121_s02.png",
+                           "source":  "20261226-024121",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-024121_s03.png",
+                           "source":  "20261226-024121",
+                           "index":  3
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-024121_s04.png",
+                           "source":  "20261226-024121",
+                           "index":  4
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-024121_s05.png",
+                           "source":  "20261226-024121",
+                           "index":  5
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-024121_s06.png",
+                           "source":  "20261226-024121",
+                           "index":  6
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-024326_s01.png",
+                           "source":  "20261226-024326",
+                           "index":  1
+                       }
+                   ]
+    },
+    {
+        "id":  "b12",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-024326_s02.png",
+                           "source":  "20261226-024326",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s01.png",
+                           "source":  "20261226-105144",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s02.png",
+                           "source":  "20261226-105144",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s03.png",
+                           "source":  "20261226-105144",
+                           "index":  3
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s04.png",
+                           "source":  "20261226-105144",
+                           "index":  4
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s05.png",
+                           "source":  "20261226-105144",
+                           "index":  5
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s06.png",
+                           "source":  "20261226-105144",
+                           "index":  6
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s07.png",
+                           "source":  "20261226-105144",
+                           "index":  7
+                       }
+                   ]
+    },
+    {
+        "id":  "b13",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s08.png",
+                           "source":  "20261226-105144",
+                           "index":  8
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s09.png",
+                           "source":  "20261226-105144",
+                           "index":  9
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s10.png",
+                           "source":  "20261226-105144",
+                           "index":  10
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s11.png",
+                           "source":  "20261226-105144",
+                           "index":  11
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s12.png",
+                           "source":  "20261226-105144",
+                           "index":  12
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s13.png",
+                           "source":  "20261226-105144",
+                           "index":  13
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s14.png",
+                           "source":  "20261226-105144",
+                           "index":  14
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s15.png",
+                           "source":  "20261226-105144",
+                           "index":  15
+                       }
+                   ]
+    },
+    {
+        "id":  "b14",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-162430_s01.png",
+                           "source":  "20261226-162430",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-162430_s02.png",
+                           "source":  "20261226-162430",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-162430_s03.png",
+                           "source":  "20261226-162430",
+                           "index":  3
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-162430_s04.png",
+                           "source":  "20261226-162430",
+                           "index":  4
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-162430_s05.png",
+                           "source":  "20261226-162430",
+                           "index":  5
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190114_s01.png",
+                           "source":  "20261226-190114",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190114_s02.png",
+                           "source":  "20261226-190114",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190114_s03.png",
+                           "source":  "20261226-190114",
+                           "index":  3
+                       }
+                   ]
+    },
+    {
+        "id":  "b15",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190114_s04.png",
+                           "source":  "20261226-190114",
+                           "index":  4
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190114_s05.png",
+                           "source":  "20261226-190114",
+                           "index":  5
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190114_s06.png",
+                           "source":  "20261226-190114",
+                           "index":  6
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190114_s07.png",
+                           "source":  "20261226-190114",
+                           "index":  7
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190114_s08.png",
+                           "source":  "20261226-190114",
+                           "index":  8
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190114_s09.png",
+                           "source":  "20261226-190114",
+                           "index":  9
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190114_s10.png",
+                           "source":  "20261226-190114",
+                           "index":  10
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190114_s11.png",
+                           "source":  "20261226-190114",
+                           "index":  11
+                       }
+                   ]
+    },
+    {
+        "id":  "b16",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190114_s12.png",
+                           "source":  "20261226-190114",
+                           "index":  12
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190245_s01.png",
+                           "source":  "20261226-190245",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190245_s02.png",
+                           "source":  "20261226-190245",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190325_s01.png",
+                           "source":  "20261226-190325",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190325_s02.png",
+                           "source":  "20261226-190325",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190451_s01.png",
+                           "source":  "20261226-190451",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190451_s02.png",
+                           "source":  "20261226-190451",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190550_s01.png",
+                           "source":  "20261226-190550",
+                           "index":  1
+                       }
+                   ]
+    },
+    {
+        "id":  "b17",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190550_s02.png",
+                           "source":  "20261226-190550",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190728_s01.png",
+                           "source":  "20261226-190728",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-190728_s02.png",
+                           "source":  "20261226-190728",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-191238_s01.png",
+                           "source":  "20261226-191238",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-191238_s02.png",
+                           "source":  "20261226-191238",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-191238_s03.png",
+                           "source":  "20261226-191238",
+                           "index":  3
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-191238_s04.png",
+                           "source":  "20261226-191238",
+                           "index":  4
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-195454_s01.png",
+                           "source":  "20261226-195454",
+                           "index":  1
+                       }
+                   ]
+    },
+    {
+        "id":  "b18",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-195454_s02.png",
+                           "source":  "20261226-195454",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-195454_s03.png",
+                           "source":  "20261226-195454",
+                           "index":  3
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-195454_s04.png",
+                           "source":  "20261226-195454",
+                           "index":  4
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-195454_s05.png",
+                           "source":  "20261226-195454",
+                           "index":  5
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-195550_s01.png",
+                           "source":  "20261226-195550",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-195550_s02.png",
+                           "source":  "20261226-195550",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-195716_s01.png",
+                           "source":  "20261226-195716",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-195716_s02.png",
+                           "source":  "20261226-195716",
+                           "index":  2
+                       }
+                   ]
+    },
+    {
+        "id":  "b19",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-195729_s01.png",
+                           "source":  "20261226-195729",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-195729_s02.png",
+                           "source":  "20261226-195729",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-195836_s01.png",
+                           "source":  "20261226-195836",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-195836_s02.png",
+                           "source":  "20261226-195836",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-195854_s01.png",
+                           "source":  "20261226-195854",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-195854_s02.png",
+                           "source":  "20261226-195854",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-195857_s01.png",
+                           "source":  "20261226-195857",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-195857_s02.png",
+                           "source":  "20261226-195857",
+                           "index":  2
+                       }
+                   ]
+    },
+    {
+        "id":  "b20",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-200119_s01.png",
+                           "source":  "20261226-200119",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-200119_s02.png",
+                           "source":  "20261226-200119",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-200830_s01.png",
+                           "source":  "20261226-200830",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-200830_s02.png",
+                           "source":  "20261226-200830",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-200830_s03.png",
+                           "source":  "20261226-200830",
+                           "index":  3
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-201117_s01.png",
+                           "source":  "20261226-201117",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-201117_s02.png",
+                           "source":  "20261226-201117",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-201249_s01.png",
+                           "source":  "20261226-201249",
+                           "index":  1
+                       }
+                   ]
+    },
+    {
+        "id":  "b21",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-201249_s02.png",
+                           "source":  "20261226-201249",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-201339_s01.png",
+                           "source":  "20261226-201339",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-201339_s02.png",
+                           "source":  "20261226-201339",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-201458_s01.png",
+                           "source":  "20261226-201458",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-201458_s02.png",
+                           "source":  "20261226-201458",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-201558_s01.png",
+                           "source":  "20261226-201558",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-201558_s02.png",
+                           "source":  "20261226-201558",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-201659_s01.png",
+                           "source":  "20261226-201659",
+                           "index":  1
+                       }
+                   ]
+    },
+    {
+        "id":  "b22",
+        "slices":  [
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-201659_s02.png",
+                           "source":  "20261226-201659",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-201905_s01.png",
+                           "source":  "20261226-201905",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-201905_s02.png",
+                           "source":  "20261226-201905",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-201913_s01.png",
+                           "source":  "20261226-201913",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-201913_s02.png",
+                           "source":  "20261226-201913",
+                           "index":  2
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-205529_s01.png",
+                           "source":  "20261226-205529",
+                           "index":  1
+                       },
+                       {
+                           "file":  "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-205529_s02.png",
+                           "source":  "20261226-205529",
+                           "index":  2
+                       }
+                   ]
+    }
+]

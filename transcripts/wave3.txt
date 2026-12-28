@@ -1,0 +1,1685 @@
+workflow "harry-chat-transcribe-w3" completed (6 agents).
+Return value:
+[
+  {
+    "id": "b13",
+    "ok": true,
+    "data": {
+      "slices": [
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-020956_s05.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ahaaaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: Harish babu] Ohhh",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Everyone call me as Harry or hariiii",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ohh",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "What should I call you then",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Baby🤭🤭🫣",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-022230_s01.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ayna your adhaar card says a very different story doesn't it",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Nijam cheppandi age enti needi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Nijam cheppandi age enti needi] Wait na adhar pampestha",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Sure waiting",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Enti intha time padtundi edit chestunnaraa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Wallet dorakaledu car lo undi anukunta",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "I will send you in the morning",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ee generation lo phone lo undakunda untada adhaar",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Naku adhaar tho work undi chepu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Mmm",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Sarele",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-022230_s02.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Ina ani nena cheputhuna Nv emina cheputhunava",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Aynaa em thelusukokunda ne swayamvaram varaku vellipoyaru",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Nee name kuda thelidu nak",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Hari harry what is it",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Aynaa em thelusukokunda ne swayamvaram varaku vellipoyaru] Nuvvu invite cheyyakunda ela vasthanu madam... pilupu vasthe swayamvaram varaku kaadhu, direct ga first row lo vachestha! 😉❤️",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Harish babu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ahaaaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: Harish babu] Ohhh",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Everyone call me as Harry or hariiii",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ohh",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "What should I call you then",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-022230_s03.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Baby🤭🤭🫣",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Too fast",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Indake evaro let's take it slow annaru",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Baby antha fast aa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "photo",
+              "text": "Photo",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Chuse lopu poindi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Send again",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Atleast view once kakunda view twice lo pettocchu ga",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ila easy ga ela nammesta nenu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ma ammailaki enjoy bhayalu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "photo",
+              "text": "Photo",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Em anukoku",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Ma mom lecharu",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-022230_s04.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Oh",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Eduku light on chasavu ee time lo car key tesukoni ato pothunavu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: Eduku light on chasavu ee time lo car key tesukoni ato pothunavu] Areree",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "It's okay rep matladochu",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-022913_s01.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Edit ani thelsipothundi leee akkada watermarks undipoyayy] I didn't understand",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Adhaar lo watermarks unnayy",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "photo",
+              "text": "Photo of an Aadhaar card",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ilaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Tech student amma ikkadaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Antha easy kadu",
+              "timeLabel": null
+            }
+          ]
+        }
+      ]
+    },
+    "raw": null
+  },
+  {
+    "id": "b14",
+    "ok": true,
+    "data": {
+      "slices": [
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-022913_s02.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ilaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Tech student amma ikkadaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Antha easy kadu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Screenshot Ela tesukunavu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Screenshot thiyaledu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Have my own techniques",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Cheppa ga hacker friend ani nerpichadu eppudo",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ippud panikochindi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Naku Nenu edit pampinchi correct pani chasa itha",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ahaa endukuu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Age inka ekuva na midi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "There's nothing to be embarrassed about it",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "I won't judge",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Nv kuda evaro telyadhu Chudo Epudo hack anto adho adho antonavu",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-022913_s03.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ante na jagrathalo nen unna",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Nenu kuda undale kada",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Yesyes undali",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "That's what I did",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Yep",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "That's what I did",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Yep",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "That's what I did",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Yep",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Makes sensee",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Vammo aboard aa anukutha India na danger ga undi kada",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Danger em undi just protective about ourselves",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ippud careful unte tharvata regret kakunda untam kadaaa",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-022913_s04.png",
+          "messages": []
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-024121_s01.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "How did u took screenshot",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "I feel like idi andariki ravalsina skill",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "It's not a screenshot",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "There are different ways where we can get that without having to take a screenshot",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Antha pedda magic em kadu le ayna",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Nv Njm ga girl aa na",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Pic lo undi nva na",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ah doubt enduku ochindi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: Pic lo undi nva na] Avnu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ante",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-024121_s02.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Emo Nv hack adhe edhe antonavu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Girls smart undaru antunnavaaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Idi pure discrimination",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ippud nen hurt ayya",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Especially cs student nenu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Basic skills konni",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Itha Nv further lo naku pampincha adhe correct kadu antavu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ade mata nen kuda anochu ga",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Nen just jagrata padda anthe",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "It's a scary place yk",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "See if I meet you face to face even I can show my original id",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Offline is a different thing kada appudu trust untadi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "It's okay vibe ruin chesinattunna nen",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-024121_s03.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Seriously na mind antha block chasavu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Hahahaaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Im proud of myself ig",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Last June lo na account hack idhe",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ayya ela",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "12lak varaku podhi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Bank acc ah",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Apudo nuchi Ela original pass chiyaledu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Bank acc ah] Yes",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Nen insta acc anukunnaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "U don't know my heart beat rise like anything",
+              "timeLabel": null
+            }
+          ]
+        }
+      ]
+    },
+    "raw": null
+  },
+  {
+    "id": "b15",
+    "ok": true,
+    "data": {
+      "slices": [
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-024121_s04.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "U don't know my heart beat rise like anything",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: Apudo nuchi Ela original pass chiyaledu] Understandable",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Whyyy",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Malle inko hacker aa ani",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Hacker ante ala kad broo just get to know your details",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Vammo ala anukunnavaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Don't worry too much",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Andaru na Medha padothunaru millions billions una vallani odhel Nanu patokunaru anti ani",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: Andaru na Medha padothunaru millions billions una vallani odhel Nanu patokunaru anti ani] Haha em kad le ala",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Otps avi cheppakapothe chalu we're safe",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Njm ga Nv itha dp lo una girl aa kada",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Avnu ra babu",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-024121_s05.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Otps avi cheppakapothe chalu we're safe] Nenu em pass chiyaledu still I lost money",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Vammo formalities drop chesesa this is not much like me",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: Nenu em pass chiyaledu still I lost money] Ala ela pothay",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Edaina link click chesara",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "No",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Weird how can that happen",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Recover ayyaya mari",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Still cobs didn't find my money",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Oh that's sad",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Hack idhe Kuda Warangal nuchi ata",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "...",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-024121_s06.png",
+          "messages": []
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-024326_s01.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Nv Warangal annaka I got scared",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Warangal lo kuda unnara alaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: Nv Warangal annaka I got scared] Vala proper warangal hyd lo untad",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Police identified location Warangal",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Achaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "reel",
+              "text": "Shared reel from lexunsaid: \"Born to be a romantic girl but forced to be a single girl because wft is this generation of men\" (caption: lexunsaid Follow @lexunsaid for more daily quotes... #relatable ...)",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-024326_s02.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Nenu Inka shock lo nuchi rakalekapothuna",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s01.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Oh that's sad",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Hack idhe Kuda Warangal nuchi ata",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Nv Warangal annaka I got scared",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Warangal lo kuda unnara alaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: Nv Warangal annaka I got scared] Vala proper warangal hyd lo untad",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Police identified location Warangal",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Achaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "reel",
+              "text": "Shared reel from lexunsaid: \"Born to be a romantic girl but forced to be a single girl because wft is this generation of men\"",
+              "timeLabel": null
+            }
+          ]
+        }
+      ]
+    },
+    "raw": null
+  },
+  {
+    "id": "b16",
+    "ok": true,
+    "data": {
+      "slices": [
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s02.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "lexunsaid Follow @lexunsaid for more daily quotes... #relatable ...",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Nenu Inka shock lo nuchi rakalekapothuna",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Chill chill",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Nuve first text chesav marchipothunnava",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Edaina unte nen approach ayi undedi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Ya I trust you",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Nuv evaro kuda thelidu nak inka",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Mottam ga",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Edaina unte nen approach ayi undedi] Please Nv Ela hint evaku",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Em hint nen clarity istunna",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Just chill",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Aa mood vibe antha miss chasavu oka msg tho",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s03.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Aree sorryyy",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Please don’t mind Ni selfie pampinchu one view lo na",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Im not comfortable sending that yet",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Matladtu matladtu na phone lo charging aypoi off ayinde",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Dp una girl naku chala nachindi adhe nva itha bagudo ani anukutona hope edhe fake id ithha kadu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "It's not",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Ninu trust chasa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Naku ni la hacking telyadhu em telyadhu rest u know how I found",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "photo",
+              "text": "Photo",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Devuda",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Different pic in same outfit enough proof?",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s04.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "If I’d ur face how can I see",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "I don’t know how to take screenshots in one view",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Outfit and everything same eh gaa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "It's okay",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "It's upon you anyways",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Trust cheyala odda ani",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "+447883288959 Ninu trust chasthuna kabati I shared my number what’s up text me leda it’s up to u",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "system",
+              "text": "Phone number +44 7883 288959",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Instagram is finee ig",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ivale kada text chesindi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Technical ga ninna anuko",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "No number will deside trust or not",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s05.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Take ur time",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ok",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "I will wait for ur msg in what’s up",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Chalo chala late ayindi",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Goodnight inka",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Naku Inka nidra kuda osthadhe anukutonava",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Ok",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Enduk radu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Nv padoko",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ekkuva alochinchaddu ala",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Nenu hackers gurchi think chiyaledu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Nv real ani korokutona",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Nv real avale ani korukutona",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Cafe lo chusa annav ga",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s06.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Real ani thelusu ga",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Epudo Natho chat chasthudhe aa girl aa na ani na mind lo run ithudhe",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Eh cafe lo chusav inthaki",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Nen thirugutune unta",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Lab start ithudhe",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Beside military hotel",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Lab ah",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Italian Name",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Labson something",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Lasabrona",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Might be",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Lasabroso",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Lasabroso] Haa adhe",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Hyd eppud ostunnar",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s07.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Y",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Just asking workshop host chestunna lasabroso lo",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ee sunday",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Avna",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Haa",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Going to Sabarimala",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Sunday",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ohhh",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Ok chudam",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Oki",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "9581745402",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "system",
+              "text": "Phone number 095817 45402",
+              "timeLabel": null
+            }
+          ]
+        }
+      ]
+    },
+    "raw": null
+  },
+  {
+    "id": "b17",
+    "ok": true,
+    "data": {
+      "slices": [
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s08.png",
+          "messages": [
+            {
+              "speaker": "right",
+              "kind": "system",
+              "text": "Contact card: 095817 45402 (WhatsApp message / WhatsApp call)",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "This is my no",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Im trusting let's see",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Phone pay leda neku",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ledu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Devuda",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Dad de use chestunna",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Acc create cheyali",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "And work ki ee no use chesta nen",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Ok 👍",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "You can see workshop gurinchi evaraina theliste share vallaki",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: You can see workshop gurinchi evaraina theliste share vallaki] Ok",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ee week first time hosting",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s09.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Number echa antha trust undi request eduku accept chiyaledu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: Ee week first time hosting] Avna",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "[replying to: Number echa antha trust undi request eduku accept chiyaledu] Adi anthee",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Na photos untay acc lo so",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "photo",
+              "text": "Shared Instagram post by kala.with.katha: Kala with Katha workshop poster – 27 Dec 2026, 11AM–3PM, La sabroso Cafe, Madhapur, slots are open",
+              "timeLabel": null
+            }
+          ]
+        },
+        {
+          "file": "C:\\Code\\Exposé\\harry-archive\\slices\\20261226-105144_s10.png",
+          "messages": [
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "Nenu m chastha ni pic tho",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Em cheyav kani enduku le",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Ayna nen na work no eh icha personal kadu",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "If I trust you enough appud inko no",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "See tanvi if u don't trust me pls block me here itself Ela judge chase doubt full ga hurt chiyaku",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "Judge cheyatile",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "text",
+              "text": "It's just yk how it's these days",
+              "timeLabel": null
+            },
+            {
+              "speaker": "left",
+              "kind": "text",
+              "text": "[replying to: If I trust you enough appud inko no] Wat this ??",
+              "timeLabel": null
+            },
+            {
+              "speaker": "right",
+              "kind": "
+… [truncated: 17352 more characters]

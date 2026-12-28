@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta name="color-scheme" content="light">
-  <meta name="description" content="A locally stored, private archive of a conversation between Tanvi and Harry.">
-  <title>Tanvi & Harry — a private archive</title>
+  <meta name="description" content="A locally stored, private archive of a conversation between Harry and the account owner.">
+  <title>Harry — a private archive</title>
   <link rel="stylesheet" href="styles.css">
   <script src="messages.js" defer></script>
   <script src="app.js" defer></script>
@@ -18,7 +18,7 @@
         <div class="brandline"><span class="brandline__seal">T<span>&</span>H</span><span>Private archive</span></div>
         <header class="cover">
           <p class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span> Instagram · direct messages</p>
-          <h1>Tanvi <i>&</i><br>Harry</h1>
+          <h1>Harry <i>&</i><br>the archive</h1>
           <p class="cover__dates">25–26 December 2026</p>
           <p class="cover__intro">A conversation kept in its own words, in the order it was saved.</p>
         </header>
@@ -26,7 +26,7 @@
         <section class="share" aria-label="Message split">
           <div class="share__caption"><span>Who said what</span><span id="share-total">— messages</span></div>
           <div class="share__bar" aria-hidden="true"><span id="share-harry"></span><span id="share-tanvi"></span></div>
-          <div class="share__legend"><span><i class="key key--harry"></i>Harry <b id="harry-share">—</b></span><span>Tanvi <b id="tanvi-share">—</b><i class="key key--tanvi"></i></span></div>
+          <div class="share__legend"><span><i class="key key--harry"></i>Harry <b id="harry-share">—</b></span><span>Account owner <b id="tanvi-share">—</b><i class="key key--tanvi"></i></span></div>
         </section>
 
         <section class="stats" aria-label="Archive overview">
@@ -42,7 +42,7 @@
           <div class="segmented" role="group" aria-label="Filter by sender">
             <button type="button" class="is-active" data-sender="all" aria-pressed="true">Everyone</button>
             <button type="button" data-sender="left" aria-pressed="false">Harry</button>
-            <button type="button" data-sender="right" aria-pressed="false">Tanvi</button>
+            <button type="button" data-sender="right" aria-pressed="false">Account owner</button>
           </div>
           <label class="media-toggle"><input type="checkbox" id="media-only"><span class="toggle-mark" aria-hidden="true"></span>Messages with shared media</label>
         </section>
@@ -63,12 +63,12 @@
       </header>
 
       <section class="intro" aria-labelledby="intro-title">
-        <div class="intro__copy"><p class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span> A saved conversation</p><h2 id="intro-title">Somewhere between<br>hello <i>and</i> everything.</h2><p class="intro__dek">A private record of messages between Tanvi and Harry. Read chronologically, with the original spelling and Romanized Telugu left intact.</p></div>
+        <div class="intro__copy"><p class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span> A saved conversation</p><h2 id="intro-title">Somewhere between<br>hello <i>and</i> everything.</h2><p class="intro__dek">A private record of messages between Harry and the account owner. Read chronologically, with the original spelling and Romanized Telugu left intact.</p></div>
         <div class="intro__note"><span class="intro__note-mark" aria-hidden="true">“</span><p>Keep the words.<br>Leave the noise.</p><span class="intro__note-rule"></span><small>ARCHIVE NOTE · 01</small></div>
       </section>
 
       <div class="thread-head"><div><span class="thread-head__index">THE THREAD</span><span class="thread-head__hint" id="visible-count">Preparing messages…</span></div><span class="thread-head__line"></span><a href="#top" class="back-top" aria-label="Back to top">↑</a></div>
-      <section id="thread" class="thread" aria-live="polite" aria-label="Messages between Tanvi and Harry"></section>
+      <section id="thread" class="thread" aria-live="polite" aria-label="Messages between Harry and the account owner"></section>
       <section id="empty-state" class="empty-state" hidden><span class="empty-state__mark">⌕</span><h3>No messages found</h3><p>Try another word or clear a filter to return to the conversation.</p><button type="button" id="reset-empty">Show everything</button></section>
 
       <section id="gallery" class="gallery" aria-labelledby="gallery-title"><div class="gallery__head"><div><p class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span> Beyond the words</p><h2 id="gallery-title">Shared along the way<span class="gallery__count" id="gallery-heading-count"></span></h2></div><p class="gallery__intro">Some messages included photos, reels, or calls. Their previews and identifying details are intentionally omitted from this local reading copy.</p></div><div id="gallery-grid" class="gallery__grid"></div></section>

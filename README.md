@@ -1,7 +1,7 @@
-# Tanvi & Harry, a private archive
+# Harry, a private archive
 
 A small static site that renders a saved Instagram DM conversation between
-Tanvi and Harry as a readable archive: a message thread with sender filters and
+Harry and the account owner as a readable archive: a message thread with sender filters and
 search, inline photo and reel thumbnails, and a media index with a lightbox.
 
 Everything is local. There is no backend, no build step and no network request:

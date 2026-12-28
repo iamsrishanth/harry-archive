@@ -17,7 +17,7 @@
   let query = '';
 
   const esc = (v) => String(v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const nameOf = (s) => (s === 'left' ? 'Harry' : s === 'right' ? 'Tanvi' : '');
+  const nameOf = (s) => (s === 'left' ? 'Harry' : s === 'right' ? 'You' : '');
   const isNotice = (m) => m.speaker === 'time' || m.speaker === 'day';
   const isMedia = (m) => !isNotice(m) && m.kind && m.kind !== 'text' && m.kind !== 'sticker';
   const plural = (n, one, many) => n + ' ' + (n === 1 ? one : many);

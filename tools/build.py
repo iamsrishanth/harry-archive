@@ -21,6 +21,8 @@ PHONE = re.compile(r"(?:\+?\d[\d \-]{8,}\d)")
 ID_DOC = re.compile(r"(adhaar|aadhaar|adhar)", re.IGNORECASE)
 PERSON = re.compile(r"\b(harish babu|bongani harish babu)\b", re.IGNORECASE)
 DOB = re.compile(r"\b(DOB|date of birth)\s*[:·]?\s*\d{2}/\d{2}/\d{4}", re.IGNORECASE)
+# the account owner's name, as written in the chat (also inside reply quotes)
+ACCOUNT_NAME = re.compile(r"\btanvi+\b", re.IGNORECASE)
 
 
 def redact(text: str) -> str:
@@ -29,6 +31,7 @@ def redact(text: str) -> str:
         return f"Identity document {detail} redacted."
     text = PERSON.sub("the person in the document", text)
     text = DOB.sub("date of birth redacted", text)
+    text = ACCOUNT_NAME.sub("[name redacted]", text)
 
     def phone(m):
         digits = re.sub(r"\D", "", m.group(0))
@@ -132,7 +135,7 @@ def main() -> None:
                             "thumbs": thumbs})
 
     data = {
-        "title": "Harry",
+        "title": "Harry & the account owner",
         "total": len(talk) + sum(1 for m in messages if m["speaker"] == "time"),
         "messageCount": len(talk),
         "speakers": {"left": left, "right": right},
